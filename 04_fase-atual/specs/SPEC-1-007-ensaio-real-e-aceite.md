@@ -43,7 +43,7 @@ demonstração e dá o aceite da Fase 1.
 - [ ] Ensaio J3 concluído.
 - [ ] 13 testes com evidência na tabela.
 - [ ] Lista “Para a Fase 2” registrada.
-- [ ] D-18 decidida.
+- [x] D-18 decidida (23/11, Kimberly: manter o plano gratuito do Supabase na Fase 1).
 - [ ] Demonstração feita e aceite registrado.
 
 ## Critérios de aceite

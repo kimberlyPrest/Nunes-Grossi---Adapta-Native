@@ -36,7 +36,7 @@ Resolva nesta ordem. Se alguma não estiver resolvida, o ensaio mede a coisa err
 |---|---|---|---|
 | 1 | **T4.00 — revisão de J6 e J3** está aberta desde 29/10 | A SPEC-1-007 exige as SPECs 1-001 a 1-006 aceitas. O ensaio roda sobre os fluxos como estão hoje; se a revisão mudar etapa, o ensaio é refeito | Isabelle (J6) e Sheyla (J3) |
 | 2 | **Isabelle, Sheyla e a pessoa do pós-venda Saúde não têm conta** | Sem usuário real não existe "ensaio com pessoas reais" (CA-1-29) | Viviane define perfil/função/equipe; Louise cadastra (T7.01) |
-| 3 | **D-18 (Supabase Pro, ~US$ 25/mês) não decidida** | É item de aceite (CA-1-30) | Viviane |
+| 3 | ~~**D-18 (Supabase Pro, ~US$ 25/mês) não decidida**~~ **RESOLVIDA em 23/11:** mantido o plano gratuito na Fase 1 (decisão da Kimberly, `01_projeto/decisoes.md`) | Era item de aceite (CA-1-30) | — |
 
 **4. NG-2026-000008 parada na etapa 12 — RESOLVIDA em 16/11.** A etapa 12 foi concluída de verdade pela conta "Pós Venda": a oportunidade saiu de *Ganha — em finalização* para **Concluída**, com as 12 etapas fechadas e a linha do tempo registrando quem concluiu e quando. Isso já vale como evidência da **parte mecânica da J6** (etapas, ganho na 11, passagem para o pós-venda, fim na 12). O ensaio com pessoas reais (item 2) continua necessário para a CA-1-29, mas o caminho já está provado ponta a ponta.
 

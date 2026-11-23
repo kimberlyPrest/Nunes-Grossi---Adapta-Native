@@ -1,6 +1,6 @@
 # Status do projeto
 
-**Atualizado em:** 10/11/2026
+**Atualizado em:** 23/11/2026
 **Fase em execução:** Fase 1 — Primeira jornada viva (previsão: 20/10 a 30/10/2026)
 
 ## Agora
@@ -33,9 +33,10 @@
 
 1. **Nenhuma task de implementação pendente** — a última (T6.03) foi concluída em 10/11. Restam 7 tasks de pessoas.
 2. **T4.00** (revisão da J6 pela Isabelle e da J3 pela Sheyla) é o item que destrava a fila: sem ela não há T4.03 nem ensaios. Aberta desde 29/10.
-3. Kimberly decidir as dúvidas abertas: **D-19** (migração de oportunidades ao desativar usuário), **D-20** (inativar contato) e **D-21** (oportunidades de cliente arquivado) — detalhes em `01_projeto/decisoes.md` e `06_notas/2026-10-27-duvidas-para-kimberly.md`.
-4. Confirmar as duas emendas da SPEC-1-005 já implementadas: regra 3 (D-23, opção B) e regra 10 (D-24, opção C).
+3. ~~Kimberly decidir D-19, D-20 e D-21~~ **Decididas em 23/11** (`01_projeto/decisoes.md`): D-19 e D-20 viram emendas pequenas **depois do aceite** (não bloqueiam a fase); D-21 fica com a opção C, que já está implementada (T3.02).
+4. ~~Confirmar as emendas da SPEC-1-005~~ **Confirmadas em 23/11** e registradas na tabela de emendas da SPEC (regra 3 = D-23 B; regra 10 = D-24 C). **D-18 decidida:** mantém o plano gratuito do Supabase.
 5. Decidir com a Viviane a nova data do aceite: a fase tinha prazo em 30/10 e o trabalho técnico terminou em 10/11; restam T4.00/T4.03 e a leva T7 de ensaio e aceite. **Em 16/11 o roteiro do ensaio (`04_fase_atual/roteiro-leva-T7.md`) foi atualizado e publicado** — o caminho da J6 já está provado pelo banco; falta gente e conta.
-6. Viviane responder D-01, D-03 e D-12 (`01_projeto/decisoes.md`).
+6. Viviane responder D-01, D-03 e D-12 (`01_projeto/decisoes.md`) e **definir o perfil de Isabelle, Sheyla e da pessoa do pós-venda** (Colaborador ou Gestor), que é a trava 2 do ensaio (`04_fase-atual/roteiro-leva-T7.md`).
+7. **O que falta para o aceite agora:** a revisão dos fluxos (T4.00 → T4.03), os usuários reais (T7.01), os ensaios J6 e J3 (T7.02/T7.03), os 13 testes (T7.04) e a demonstração com o aceite da Viviane (T7.05). Proposta: ensaio e aceite num encontro só, antes de 01/12.
 
 Nenhuma aprovação funcional ou liberação para produção é inferida pelo estado deste repositório.
