@@ -146,7 +146,7 @@ select 'usuarios ativos', count(*)::text
 
 > A J3 tem **7 etapas**. A etapa 5 (**Registro no Quiver — pendente**) é a etapa de ganho do fluxo: ao concluí-la, a oportunidade vira **Ganha — em finalização** e **continua** para a 6.
 >
-> Esta é a J3 **como a Sheyla a aprovou em 25/11** — ela revisou as 7 etapas e não pediu nenhuma mudança, então o ensaio roda sobre o fluxo que ela validou. Se algo aqui não bater com o que ela conhece do dia a dia, é anotação para a Fase 2, não defeito.
+> Esta é a J3 **como a Sheyla aprovou em 25/11** — ela revisou as 7 etapas e não pediu nenhuma mudança, então o ensaio roda sobre o fluxo que ela validou. Se algo aqui não bater com o que ela conhece do dia a dia, é anotação para a Fase 2, não defeito.
 
 1. Sheyla entra → **Nova oportunidade** → cliente real, produto **Seguro Empresarial**, seguradora **Porto Seguro**, responsável = Sheyla, origem, valor, data prevista.
    **Esperado:** ficha com **7 etapas**, etapa 1 **Coleta de dados do risco** atual.
